@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# WireGuard Persistent Data (IMPORTANT)
+.wg-easy/
+vpn/
+
+# Docker Local Configs
+docker-compose.yml
+hash.txt
